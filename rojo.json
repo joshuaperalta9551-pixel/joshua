@@ -1,0 +1,1 @@
+{"name": "Pekora Game Project","description": "Configuration for Visual Studio Code to publish to Roblox","roblox": {"gameId": "YOUR_GAME_ID","publishToRoblox": true},"scripts": {"update": "YOUR_UPDATE_SCRIPT","publish": "your_publish_script_here"}}
